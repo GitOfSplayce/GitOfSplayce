@@ -71,7 +71,7 @@
 ---
 
 <div align="center"><sub>
-Généré le 4 décembre 2026 à 06:23 à partir des 47 dépôts du compte ·
+Généré le 5 décembre 2026 à 14:30 à partir des 47 dépôts du compte ·
 <a href="scripts/generate.mjs">le script</a> · <a href=".github/workflows/update-readme.yml">le workflow</a>
 </sub></div>
 <!-- STATS:END -->
