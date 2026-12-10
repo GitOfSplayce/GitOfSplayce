@@ -16,15 +16,15 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 <rect x=".5" y=".5" width="839" height="151" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
 
 <text x="24" y="36" class="h">Langages</text>
-<text x="816" y="36" class="m s" text-anchor="end">64,7 Mo de code · 23 langages · 43 projets</text>
+<text x="816" y="36" class="m s" text-anchor="end">65 Mo de code · 23 langages · 43 projets</text>
 <clipPath id="bar"><rect x="24" y="58" width="792" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><g style="transform-origin:24px 0;animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards"><rect x="24.00" y="58" width="482.88" height="10" fill="#3178c6"/><rect x="506.88" y="58" width="72.61" height="10" fill="#f1e05a"/><rect x="579.49" y="58" width="57.21" height="10" fill="#f34b7d"/><rect x="636.70" y="58" width="52.10" height="10" fill="#3572A5"/><rect x="688.79" y="58" width="33.31" height="10" fill="#e34c26"/><rect x="722.10" y="58" width="20.24" height="10" fill="#663399"/><rect x="742.34" y="58" width="17.27" height="10" fill="#4F5D95"/><rect x="759.61" y="58" width="15.68" height="10" fill="#41b883"/><rect x="775.29" y="58" width="15.42" height="10" fill="#dea584"/><rect x="790.71" y="58" width="25.29" height="10" fill="#d1d9e0"/></g></g>
+<g clip-path="url(#bar)"><g style="transform-origin:24px 0;animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards"><rect x="24.00" y="58" width="484.07" height="10" fill="#3178c6"/><rect x="508.07" y="58" width="72.34" height="10" fill="#f1e05a"/><rect x="580.41" y="58" width="56.99" height="10" fill="#f34b7d"/><rect x="637.39" y="58" width="51.89" height="10" fill="#3572A5"/><rect x="689.29" y="58" width="33.18" height="10" fill="#e34c26"/><rect x="722.47" y="58" width="20.15" height="10" fill="#663399"/><rect x="742.62" y="58" width="17.20" height="10" fill="#4F5D95"/><rect x="759.82" y="58" width="15.63" height="10" fill="#41b883"/><rect x="775.45" y="58" width="15.36" height="10" fill="#dea584"/><rect x="790.81" y="58" width="25.19" height="10" fill="#d1d9e0"/></g></g>
 <circle cx="29" cy="96" r="5" fill="#3178c6"/><text x="40" y="100" style="font-size:13px">TypeScript <tspan class="m s">61 %</tspan></text>
-<circle cx="187.4" cy="96" r="5" fill="#f1e05a"/><text x="198.4" y="100" style="font-size:13px">JavaScript <tspan class="m s">9,2 %</tspan></text>
+<circle cx="187.4" cy="96" r="5" fill="#f1e05a"/><text x="198.4" y="100" style="font-size:13px">JavaScript <tspan class="m s">9,1 %</tspan></text>
 <circle cx="345.8" cy="96" r="5" fill="#f34b7d"/><text x="356.8" y="100" style="font-size:13px">C++ <tspan class="m s">7,2 %</tspan></text>
 <circle cx="504.20000000000005" cy="96" r="5" fill="#3572A5"/><text x="515.2" y="100" style="font-size:13px">Python <tspan class="m s">6,6 %</tspan></text>
 <circle cx="662.6" cy="96" r="5" fill="#e34c26"/><text x="673.6" y="100" style="font-size:13px">HTML <tspan class="m s">4,2 %</tspan></text>
-<circle cx="29" cy="120" r="5" fill="#663399"/><text x="40" y="124" style="font-size:13px">CSS <tspan class="m s">2,6 %</tspan></text>
+<circle cx="29" cy="120" r="5" fill="#663399"/><text x="40" y="124" style="font-size:13px">CSS <tspan class="m s">2,5 %</tspan></text>
 <circle cx="187.4" cy="120" r="5" fill="#4F5D95"/><text x="198.4" y="124" style="font-size:13px">PHP <tspan class="m s">2,2 %</tspan></text>
 <circle cx="345.8" cy="120" r="5" fill="#41b883"/><text x="356.8" y="124" style="font-size:13px">Vue <tspan class="m s">2 %</tspan></text>
 <circle cx="504.20000000000005" cy="120" r="5" fill="#dea584"/><text x="515.2" y="124" style="font-size:13px">Rust <tspan class="m s">1,9 %</tspan></text>
